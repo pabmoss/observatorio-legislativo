@@ -1,6 +1,6 @@
 {
   "metodologia": "Índices oficiales; primera detección no equivale a fecha de publicación ni aprobación",
-  "ultima_consulta": "2026-11-28T17:10:36+00:00",
+  "ultima_consulta": "2026-11-28T22:52:23+00:00",
   "nuevos_en_esta_consulta": 0,
   "novedades": [
     {
@@ -1562,7 +1562,13 @@
       "identificador": "dbba88414a1c26053757",
       "fecha_documento_normalizada": "2023-05-09",
       "primera_deteccion": "2026-11-26T05:29:39+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-11-28T22:52:23+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-primera/orden-del-dia-1/7102-orden-del-dia-9-de-mayo-de-2023/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "Orden del dia 26 de abril de 2023",
@@ -3314,7 +3320,13 @@
       "identificador": "e4f0dca110433cc9cf39",
       "fecha_documento_normalizada": "2023-05-10",
       "primera_deteccion": "2026-11-26T00:38:43+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-11-28T22:52:23+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-sexta/2022-2026-1/orden-del-dia-15/primera-legislatura/7093-orden-del-di-a-sesion-10-de-mayo-de-2023/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "Orden del di a sesion 9 de mayo de 2023",
@@ -3325,7 +3337,13 @@
       "identificador": "7a10b0aa29ce36bb45d0",
       "fecha_documento_normalizada": "2023-05-09",
       "primera_deteccion": "2026-11-26T00:38:43+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-11-28T22:52:23+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-sexta/2022-2026-1/orden-del-dia-15/primera-legislatura/7092-orden-del-di-a-sesion-9-de-mayo-de-2023/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "Orden del di a sesion 3 de mayo de 2023",
@@ -5469,7 +5487,13 @@
       "identificador": "f69ff586cc1506dc9973",
       "fecha_documento_normalizada": "2023-05-13",
       "primera_deteccion": "2026-11-25T22:41:46+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-11-28T22:52:23+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7159-41-orden-del-di-a-lunes-13-de-mayo-de-2023-audiencia-publica-cucuta-reforma-pensional-acta-41/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "39 orden del di a miercoles 10 de mayo de 2023 audiencia publica reforma pensional acta 39",
@@ -5480,7 +5504,13 @@
       "identificador": "24b31ad260a7af57b687",
       "fecha_documento_normalizada": "2023-05-10",
       "primera_deteccion": "2026-11-25T22:41:46+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-11-28T22:52:23+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7134-39-orden-del-di-a-miercoles-10-de-mayo-de-2023-audiencia-publica-reforma-pensional-acta-39/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "40 orden del dia viernes 12 de mayo de 2023 control politico icbf medellin acta 40",
@@ -5491,7 +5521,13 @@
       "identificador": "d3ea9456791e381d15be",
       "fecha_documento_normalizada": "2023-05-12",
       "primera_deteccion": "2026-11-25T22:41:46+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-11-28T22:52:23+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7135-40-orden-del-dia-viernes-12-de-mayo-de-2023-control-politico-icbf-medellin-acta-40/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "38 orden del di a martes 9 de mayo de 2023 audiencia publica reforma pensional acta 38",
@@ -5502,7 +5538,13 @@
       "identificador": "1b8a842a525d1850c9a7",
       "fecha_documento_normalizada": "2023-05-09",
       "primera_deteccion": "2026-11-25T22:41:46+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-11-28T22:52:23+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7133-38-orden-del-di-a-martes-9-de-mayo-de-2023-audiencia-publica-reforma-pensional-acta-38/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "36 orden del di a mie rcoles 19 de abril de 2023 proyectos acta 36",
