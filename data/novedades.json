@@ -1,8 +1,162 @@
 {
   "metodologia": "Índices oficiales; primera detección no equivale a fecha de publicación ni aprobación",
-  "ultima_consulta": "2026-12-05T09:45:35+00:00",
-  "nuevos_en_esta_consulta": 25,
+  "ultima_consulta": "2026-12-05T18:28:25+00:00",
+  "nuevos_en_esta_consulta": 14,
   "novedades": [
+    {
+      "titulo": "Texto aprobado sesiones conjuntas pl 177 26s 305 26c competitividad",
+      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-sexta/2026-2030-1/orden-del-dia-18/primera-legislatura-2026-2027/9707-texto-aprobado-sesiones-conjuntas-pl-177-26s-305-26c-competitividad/file",
+      "fuente": "Senado · Comisión Sexta",
+      "fuente_id": "senado-c6",
+      "clase": "orden_del_dia",
+      "identificador": "7653f0b5118d5c69ce4d",
+      "fecha_documento_normalizada": null,
+      "primera_deteccion": "2026-12-05T18:28:25+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+    },
+    {
+      "titulo": "Audiencias públicas territoriales Proyecto de Ley de Competitividad - Medellín ( jpeg, 490 KB )",
+      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-sexta/2026-2030-1/orden-del-dia-18/primera-legislatura-2026-2027/9702-audiencias-publicas-territoriales-proyecto-de-ley-de-competitividad-medellin/file",
+      "fuente": "Senado · Comisión Sexta",
+      "fuente_id": "senado-c6",
+      "clase": "orden_del_dia",
+      "identificador": "0621a650c5a1097ebc07",
+      "fecha_documento_normalizada": null,
+      "primera_deteccion": "2026-12-05T18:28:25+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+    },
+    {
+      "titulo": "Audiencias públicas territoriales Proyecto de Ley de Competitividad - Tunja ( jpeg, 323 KB )",
+      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-sexta/2026-2030-1/orden-del-dia-18/primera-legislatura-2026-2027/9701-audiencias-publicas-territoriales-proyecto-de-ley-de-competitividad-tunja/file",
+      "fuente": "Senado · Comisión Sexta",
+      "fuente_id": "senado-c6",
+      "clase": "orden_del_dia",
+      "identificador": "b3de67531a7e0b40a4ea",
+      "fecha_documento_normalizada": null,
+      "primera_deteccion": "2026-12-05T18:28:25+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+    },
+    {
+      "titulo": "Audiencias públicas territoriales Proyecto de Ley de Competitividad - Neiva ( jpeg, 403 KB )",
+      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-sexta/2026-2030-1/orden-del-dia-18/primera-legislatura-2026-2027/9700-audiencias-publicas-territoriales-proyecto-de-ley-de-competitividad-neiva/file",
+      "fuente": "Senado · Comisión Sexta",
+      "fuente_id": "senado-c6",
+      "clase": "orden_del_dia",
+      "identificador": "7517eda9f95b60585157",
+      "fecha_documento_normalizada": null,
+      "primera_deteccion": "2026-12-05T18:28:25+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+    },
+    {
+      "titulo": "Audiencias públicas territoriales Proyecto de Ley de Competitividad - Barranquilla ( jpeg, 466 KB )",
+      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-sexta/2026-2030-1/orden-del-dia-18/primera-legislatura-2026-2027/9699-audiencias-publicas-territoriales-proyecto-de-ley-de-competitividad-barranquilla/file",
+      "fuente": "Senado · Comisión Sexta",
+      "fuente_id": "senado-c6",
+      "clase": "orden_del_dia",
+      "identificador": "e0a165dd88dc2cbf11f8",
+      "fecha_documento_normalizada": null,
+      "primera_deteccion": "2026-12-05T18:28:25+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+    },
+    {
+      "titulo": "33 orden del dia martes 11 de abril de 2023 control politico cnsc acta 33 2",
+      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7128-33-orden-del-dia-martes-11-de-abril-de-2023-control-politico-cnsc-acta-33-2/file",
+      "fuente": "Senado · Comisión Septima",
+      "fuente_id": "senado-c7",
+      "clase": "orden_del_dia",
+      "identificador": "6a3b79e000ca3e11af93",
+      "fecha_documento_normalizada": "2023-04-11",
+      "primera_deteccion": "2026-12-05T18:28:25+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+    },
+    {
+      "titulo": "30 orden del di a martes 21 de marzo de 2023 proyectos acta 30",
+      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7126-30-orden-del-di-a-martes-21-de-marzo-de-2023-proyectos-acta-30/file",
+      "fuente": "Senado · Comisión Septima",
+      "fuente_id": "senado-c7",
+      "clase": "orden_del_dia",
+      "identificador": "2d78e282de58bdffbd5c",
+      "fecha_documento_normalizada": "2023-03-21",
+      "primera_deteccion": "2026-12-05T18:28:25+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+    },
+    {
+      "titulo": "23 citacion sesion ordinaria discusion y votacion pl martes 03dic24 acta 23",
+      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2024-13/8536-23-citacion-sesion-ordinaria-discusion-y-votacion-pl-martes-03dic24-acta-23/file",
+      "fuente": "Senado · Comisión Septima",
+      "fuente_id": "senado-c7",
+      "clase": "orden_del_dia",
+      "identificador": "a9a9e36c1acf1a4e5c0e",
+      "fecha_documento_normalizada": null,
+      "primera_deteccion": "2026-12-05T18:28:25+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+    },
+    {
+      "titulo": "22 citacion sesion ordinaria discusion y votacion pl y actas martes 26nov24 acta 22",
+      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2024-13/8535-22-citacion-sesion-ordinaria-discusion-y-votacion-pl-y-actas-martes-26nov24-acta-22/file",
+      "fuente": "Senado · Comisión Septima",
+      "fuente_id": "senado-c7",
+      "clase": "orden_del_dia",
+      "identificador": "cd7cd81ef2c3b3995bea",
+      "fecha_documento_normalizada": null,
+      "primera_deteccion": "2026-12-05T18:28:25+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+    },
+    {
+      "titulo": "21 orden del dia martes 19 de noviembre de 2024 proyectos de ley acta 21",
+      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2024-13/8514-21-orden-del-dia-martes-19-de-noviembre-de-2024-proyectos-de-ley-acta-21/file",
+      "fuente": "Senado · Comisión Septima",
+      "fuente_id": "senado-c7",
+      "clase": "orden_del_dia",
+      "identificador": "d415d4bf026cf4622eb9",
+      "fecha_documento_normalizada": "2024-11-19",
+      "primera_deteccion": "2026-12-05T18:28:25+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+    },
+    {
+      "titulo": "20 orden del dia miercoles 13 de noviembre de 2024 control politico proposicion 11 acta 20",
+      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2024-13/8513-20-orden-del-dia-miercoles-13-de-noviembre-de-2024-control-politico-proposicion-11-acta-20/file",
+      "fuente": "Senado · Comisión Septima",
+      "fuente_id": "senado-c7",
+      "clase": "orden_del_dia",
+      "identificador": "4659f85772a43da43491",
+      "fecha_documento_normalizada": "2024-11-13",
+      "primera_deteccion": "2026-12-05T18:28:25+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+    },
+    {
+      "titulo": "19 orden del dia miercoles 06 de noviembre de 2024 control politico proposicion 15 1",
+      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2024-13/8483-19-orden-del-dia-miercoles-06-de-noviembre-de-2024-control-politico-proposicion-15-1/file",
+      "fuente": "Senado · Comisión Septima",
+      "fuente_id": "senado-c7",
+      "clase": "orden_del_dia",
+      "identificador": "37e45c3146a1c539e282",
+      "fecha_documento_normalizada": "2024-11-06",
+      "primera_deteccion": "2026-12-05T18:28:25+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+    },
+    {
+      "titulo": "18 orden del dia para el martes 29 de octubre de 2024 or pl y aprob acta s 12a15 acta 17 3 1",
+      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2024-13/8482-18-orden-del-dia-para-el-martes-29-de-octubre-de-2024-or-pl-y-aprob-acta-s-12a15-acta-17-3-1/file",
+      "fuente": "Senado · Comisión Septima",
+      "fuente_id": "senado-c7",
+      "clase": "orden_del_dia",
+      "identificador": "cdb0535abf8fe5a6cfc3",
+      "fecha_documento_normalizada": "2024-10-29",
+      "primera_deteccion": "2026-12-05T18:28:25+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+    },
+    {
+      "titulo": "17 orden del dia para el martes 22 de octubre de 2024 or pl y aprob acta 11 acta 16 todos",
+      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2024-13/8481-17-orden-del-dia-para-el-martes-22-de-octubre-de-2024-or-pl-y-aprob-acta-11-acta-16-todos/file",
+      "fuente": "Senado · Comisión Septima",
+      "fuente_id": "senado-c7",
+      "clase": "orden_del_dia",
+      "identificador": "e007e2e99dde30497629",
+      "fecha_documento_normalizada": "2024-10-22",
+      "primera_deteccion": "2026-12-05T18:28:25+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+    },
     {
       "titulo": "Audiencias públicas territoriales Proyecto de Ley de Competitividad - Yopal ( jpeg, 312 KB )",
       "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-sexta/2026-2030-1/orden-del-dia-18/primera-legislatura-2026-2027/9698-audiencias-publicas-territoriales-proyecto-de-ley-de-competitividad-yopal/file",
@@ -369,7 +523,15 @@
       "identificador": "609a6a45db84024e7a84",
       "fecha_documento_normalizada": "2026-11-10",
       "primera_deteccion": "2026-12-05T01:26:40+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-05T18:28:25+00:00",
+      "documentos_adjuntos": [
+        "https://www.camara.gov.co/wp-content/uploads/2026/11/ORDEN-DEL-DIA-noviembre-10-de-2026.pdf",
+        "https://intranet.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso.pdf",
+        "https://www.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso-1.pdf"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "Orden del dia 11 de noviembre de 2026",
@@ -399,7 +561,16 @@
       "identificador": "3eacfdf7ab9b6b5404b0",
       "fecha_documento_normalizada": "2026-11-04",
       "primera_deteccion": "2026-12-05T01:26:40+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-05T18:28:25+00:00",
+      "documentos_adjuntos": [
+        "https://www.camara.gov.co/wp-content/uploads/2026/11/Plenaria-Orden-del-Dia-Proyectos-2026-11-04.pdf",
+        "https://www.camara.gov.co/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-04-at-1.37.29-PM.pdf",
+        "https://intranet.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso.pdf",
+        "https://www.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso-1.pdf"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "Orden del dia 2026 11 04 miercoles 4 de noviembre 2026 vot pls",
@@ -410,7 +581,15 @@
       "identificador": "0b02784cc4f455402aef",
       "fecha_documento_normalizada": "2026-11-04",
       "primera_deteccion": "2026-12-05T01:26:40+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-05T18:28:25+00:00",
+      "documentos_adjuntos": [
+        "https://www.camara.gov.co/wp-content/uploads/2026/11/Orden-del-dia-2026.11.04-miercoles-4-de-noviembre-2026-Vot-pls.pdf",
+        "https://intranet.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso.pdf",
+        "https://www.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso-1.pdf"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "Orden del dia 2026 11 03 martes 3 de noviembre 2026 vot pls",
@@ -432,7 +611,16 @@
       "identificador": "bd3da3b184ce5ec3e2b9",
       "fecha_documento_normalizada": "2026-11-04",
       "primera_deteccion": "2026-12-05T01:26:40+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-05T18:28:25+00:00",
+      "documentos_adjuntos": [
+        "https://www.camara.gov.co/wp-content/uploads/2026/11/ORDEN-DEL-DIA-04-nov-2026-1.pdf",
+        "https://www.camara.gov.co/wp-content/uploads/2026/11/CIRCULAR-Modificacion-orden-del-dia-4-de-nov-2026.pdf",
+        "https://intranet.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso.pdf",
+        "https://www.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso-1.pdf"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "Orden del dia noviembre 04 de 2026",
@@ -465,7 +653,15 @@
       "identificador": "0cdb9b6236c8e48d04db",
       "fecha_documento_normalizada": "2026-11-04",
       "primera_deteccion": "2026-12-05T01:26:40+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-05T18:28:25+00:00",
+      "documentos_adjuntos": [
+        "https://www.camara.gov.co/wp-content/uploads/2026/11/ORDEN-DEL-DIA-VOTACION-PROYECTOS-422-Y-401-DE-2026-CAMARA.pdf",
+        "https://intranet.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso.pdf",
+        "https://www.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso-1.pdf"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "Comision ii orden del dia jueves 05 de noviembre de 2026",
@@ -476,7 +672,15 @@
       "identificador": "03c94818f3a710380dc5",
       "fecha_documento_normalizada": "2026-11-05",
       "primera_deteccion": "2026-12-05T01:26:40+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-05T18:28:25+00:00",
+      "documentos_adjuntos": [
+        "https://www.camara.gov.co/wp-content/uploads/2026/11/COMISION-II-ORDEN-DEL-DIA-SESIONES-CONJUNTAS-JUEVES-5-DE-NOVIEMBRE-DE-2026.pdf",
+        "https://intranet.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso.pdf",
+        "https://www.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso-1.pdf"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "Comision ii orden del dia miercoles 04 de noviembre de 2026",
@@ -1988,7 +2192,13 @@
       "identificador": "e70ca296bbe6e588567b",
       "fecha_documento_normalizada": "2026-11-10",
       "primera_deteccion": "2026-12-03T18:48:24+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-05T18:28:25+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-sexta/2026-2030-1/orden-del-dia-18/primera-legislatura-2026-2027/9708-orden-del-dia-sesion-10-de-noviembre-de-2026/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "Audiencias públicas territoriales - Proyecto de Ley de Competitividad - Cali ( jpeg, 293 KB )",
@@ -9979,238 +10189,6 @@
       "fuente_id": "senado-c7",
       "clase": "orden_del_dia",
       "identificador": "ed67d79f541835cc522d",
-      "fecha_documento_normalizada": null,
-      "primera_deteccion": "2026-11-25T22:41:46+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
-    },
-    {
-      "titulo": "46 orden del di a mie rcoles 7 de junio de 2023 proyectos acta 46",
-      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7224-46-orden-del-di-a-mie-rcoles-7-de-junio-de-2023-proyectos-acta-46/file",
-      "fuente": "Senado · Comisión Septima",
-      "fuente_id": "senado-c7",
-      "clase": "orden_del_dia",
-      "identificador": "4cd360bb58e228e5ff3b",
-      "fecha_documento_normalizada": "2023-06-07",
-      "primera_deteccion": "2026-11-25T22:41:46+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
-      "revisado_para_anexos": "2026-11-28T08:30:31+00:00",
-      "documentos_adjuntos": [
-        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7224-46-orden-del-di-a-mie-rcoles-7-de-junio-de-2023-proyectos-acta-46/file"
-      ],
-      "referencias_proyectos": [],
-      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
-    },
-    {
-      "titulo": "45 orden del di a martes 6 de junio de 2023 proyectos acta 45",
-      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7221-45-orden-del-di-a-martes-6-de-junio-de-2023-proyectos-acta-45/file",
-      "fuente": "Senado · Comisión Septima",
-      "fuente_id": "senado-c7",
-      "clase": "orden_del_dia",
-      "identificador": "938efc9e217581d9f945",
-      "fecha_documento_normalizada": "2023-06-06",
-      "primera_deteccion": "2026-11-25T22:41:46+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
-      "revisado_para_anexos": "2026-11-28T08:30:31+00:00",
-      "documentos_adjuntos": [
-        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7221-45-orden-del-di-a-martes-6-de-junio-de-2023-proyectos-acta-45/file"
-      ],
-      "referencias_proyectos": [],
-      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
-    },
-    {
-      "titulo": "44 orden del di a martes 30 de mayo de 2023 proyectos acta 44",
-      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7197-44-orden-del-di-a-martes-30-de-mayo-de-2023-proyectos-acta-44/file",
-      "fuente": "Senado · Comisión Septima",
-      "fuente_id": "senado-c7",
-      "clase": "orden_del_dia",
-      "identificador": "d7d22c0f20fc7586c92c",
-      "fecha_documento_normalizada": "2023-05-30",
-      "primera_deteccion": "2026-11-25T22:41:46+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
-      "revisado_para_anexos": "2026-11-28T17:10:36+00:00",
-      "documentos_adjuntos": [
-        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7197-44-orden-del-di-a-martes-30-de-mayo-de-2023-proyectos-acta-44/file"
-      ],
-      "referencias_proyectos": [],
-      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
-    },
-    {
-      "titulo": "43 orden del di a martes 23 de mayo de 2023 anuncios actas acta 43",
-      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7179-43-orden-del-di-a-martes-23-de-mayo-de-2023-anuncios-actas-acta-43/file",
-      "fuente": "Senado · Comisión Septima",
-      "fuente_id": "senado-c7",
-      "clase": "orden_del_dia",
-      "identificador": "8bc10ce9cf69ed0bc781",
-      "fecha_documento_normalizada": "2023-05-23",
-      "primera_deteccion": "2026-11-25T22:41:46+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
-      "revisado_para_anexos": "2026-11-28T17:10:36+00:00",
-      "documentos_adjuntos": [
-        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7179-43-orden-del-di-a-martes-23-de-mayo-de-2023-anuncios-actas-acta-43/file"
-      ],
-      "referencias_proyectos": [],
-      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
-    },
-    {
-      "titulo": "42 orden del dia miercoles 17 de mayo de 2023 anuncios actas acta 42",
-      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7160-42-orden-del-dia-miercoles-17-de-mayo-de-2023-anuncios-actas-acta-42/file",
-      "fuente": "Senado · Comisión Septima",
-      "fuente_id": "senado-c7",
-      "clase": "orden_del_dia",
-      "identificador": "31b3e5e58f241d9300af",
-      "fecha_documento_normalizada": "2023-05-17",
-      "primera_deteccion": "2026-11-25T22:41:46+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
-      "revisado_para_anexos": "2026-11-28T17:10:36+00:00",
-      "documentos_adjuntos": [
-        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7160-42-orden-del-dia-miercoles-17-de-mayo-de-2023-anuncios-actas-acta-42/file"
-      ],
-      "referencias_proyectos": [],
-      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
-    },
-    {
-      "titulo": "41 orden del di a lunes 13 de mayo de 2023 audiencia publica cucuta reforma pensional acta 41",
-      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7159-41-orden-del-di-a-lunes-13-de-mayo-de-2023-audiencia-publica-cucuta-reforma-pensional-acta-41/file",
-      "fuente": "Senado · Comisión Septima",
-      "fuente_id": "senado-c7",
-      "clase": "orden_del_dia",
-      "identificador": "f69ff586cc1506dc9973",
-      "fecha_documento_normalizada": "2023-05-13",
-      "primera_deteccion": "2026-11-25T22:41:46+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
-      "revisado_para_anexos": "2026-11-28T22:52:23+00:00",
-      "documentos_adjuntos": [
-        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7159-41-orden-del-di-a-lunes-13-de-mayo-de-2023-audiencia-publica-cucuta-reforma-pensional-acta-41/file"
-      ],
-      "referencias_proyectos": [],
-      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
-    },
-    {
-      "titulo": "39 orden del di a miercoles 10 de mayo de 2023 audiencia publica reforma pensional acta 39",
-      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7134-39-orden-del-di-a-miercoles-10-de-mayo-de-2023-audiencia-publica-reforma-pensional-acta-39/file",
-      "fuente": "Senado · Comisión Septima",
-      "fuente_id": "senado-c7",
-      "clase": "orden_del_dia",
-      "identificador": "24b31ad260a7af57b687",
-      "fecha_documento_normalizada": "2023-05-10",
-      "primera_deteccion": "2026-11-25T22:41:46+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
-      "revisado_para_anexos": "2026-11-28T22:52:23+00:00",
-      "documentos_adjuntos": [
-        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7134-39-orden-del-di-a-miercoles-10-de-mayo-de-2023-audiencia-publica-reforma-pensional-acta-39/file"
-      ],
-      "referencias_proyectos": [],
-      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
-    },
-    {
-      "titulo": "40 orden del dia viernes 12 de mayo de 2023 control politico icbf medellin acta 40",
-      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7135-40-orden-del-dia-viernes-12-de-mayo-de-2023-control-politico-icbf-medellin-acta-40/file",
-      "fuente": "Senado · Comisión Septima",
-      "fuente_id": "senado-c7",
-      "clase": "orden_del_dia",
-      "identificador": "d3ea9456791e381d15be",
-      "fecha_documento_normalizada": "2023-05-12",
-      "primera_deteccion": "2026-11-25T22:41:46+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
-      "revisado_para_anexos": "2026-11-28T22:52:23+00:00",
-      "documentos_adjuntos": [
-        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7135-40-orden-del-dia-viernes-12-de-mayo-de-2023-control-politico-icbf-medellin-acta-40/file"
-      ],
-      "referencias_proyectos": [],
-      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
-    },
-    {
-      "titulo": "38 orden del di a martes 9 de mayo de 2023 audiencia publica reforma pensional acta 38",
-      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7133-38-orden-del-di-a-martes-9-de-mayo-de-2023-audiencia-publica-reforma-pensional-acta-38/file",
-      "fuente": "Senado · Comisión Septima",
-      "fuente_id": "senado-c7",
-      "clase": "orden_del_dia",
-      "identificador": "1b8a842a525d1850c9a7",
-      "fecha_documento_normalizada": "2023-05-09",
-      "primera_deteccion": "2026-11-25T22:41:46+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
-      "revisado_para_anexos": "2026-11-28T22:52:23+00:00",
-      "documentos_adjuntos": [
-        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7133-38-orden-del-di-a-martes-9-de-mayo-de-2023-audiencia-publica-reforma-pensional-acta-38/file"
-      ],
-      "referencias_proyectos": [],
-      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
-    },
-    {
-      "titulo": "36 orden del di a mie rcoles 19 de abril de 2023 proyectos acta 36",
-      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7131-36-orden-del-di-a-mie-rcoles-19-de-abril-de-2023-proyectos-acta-36/file",
-      "fuente": "Senado · Comisión Septima",
-      "fuente_id": "senado-c7",
-      "clase": "orden_del_dia",
-      "identificador": "57df98f1fc78ee8dca60",
-      "fecha_documento_normalizada": "2023-04-19",
-      "primera_deteccion": "2026-11-25T22:41:46+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
-      "revisado_para_anexos": "2026-11-29T12:42:29+00:00",
-      "documentos_adjuntos": [
-        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7131-36-orden-del-di-a-mie-rcoles-19-de-abril-de-2023-proyectos-acta-36/file"
-      ],
-      "referencias_proyectos": [],
-      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
-    },
-    {
-      "titulo": "37 orden del di a martes 25 de abril de 2023 proyectos acta 37 1",
-      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7132-37-orden-del-di-a-martes-25-de-abril-de-2023-proyectos-acta-37-1/file",
-      "fuente": "Senado · Comisión Septima",
-      "fuente_id": "senado-c7",
-      "clase": "orden_del_dia",
-      "identificador": "00d44fda42fec9b7fe84",
-      "fecha_documento_normalizada": "2023-04-25",
-      "primera_deteccion": "2026-11-25T22:41:46+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
-      "revisado_para_anexos": "2026-11-29T03:42:01+00:00",
-      "documentos_adjuntos": [
-        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7132-37-orden-del-di-a-martes-25-de-abril-de-2023-proyectos-acta-37-1/file"
-      ],
-      "referencias_proyectos": [],
-      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
-    },
-    {
-      "titulo": "35 orden del dia martes 18 de abril de 2023 control politico mi casa ya acta 35",
-      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7130-35-orden-del-dia-martes-18-de-abril-de-2023-control-politico-mi-casa-ya-acta-35/file",
-      "fuente": "Senado · Comisión Septima",
-      "fuente_id": "senado-c7",
-      "clase": "orden_del_dia",
-      "identificador": "1ad463ddacae5662038f",
-      "fecha_documento_normalizada": "2023-04-18",
-      "primera_deteccion": "2026-11-25T22:41:46+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
-      "revisado_para_anexos": "2026-11-29T12:42:29+00:00",
-      "documentos_adjuntos": [
-        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7130-35-orden-del-dia-martes-18-de-abril-de-2023-control-politico-mi-casa-ya-acta-35/file"
-      ],
-      "referencias_proyectos": [],
-      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
-    },
-    {
-      "titulo": "34 orden del di a mie rcoles 12 de abril de 2023 proyectos acta 34 2",
-      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7129-34-orden-del-di-a-mie-rcoles-12-de-abril-de-2023-proyectos-acta-34-2/file",
-      "fuente": "Senado · Comisión Septima",
-      "fuente_id": "senado-c7",
-      "clase": "orden_del_dia",
-      "identificador": "ef8ec2970072b1bf68cc",
-      "fecha_documento_normalizada": "2023-04-12",
-      "primera_deteccion": "2026-11-25T22:41:46+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
-      "revisado_para_anexos": "2026-11-29T12:42:29+00:00",
-      "documentos_adjuntos": [
-        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7129-34-orden-del-di-a-mie-rcoles-12-de-abril-de-2023-proyectos-acta-34-2/file"
-      ],
-      "referencias_proyectos": [],
-      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
-    },
-    {
-      "titulo": "32 orden del di a mie rcoles 29 marzo de 2023 proyectos acta 32 mujer 1",
-      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7127-32-orden-del-di-a-mie-rcoles-29-marzo-de-2023-proyectos-acta-32-mujer-1/file",
-      "fuente": "Senado · Comisión Septima",
-      "fuente_id": "senado-c7",
-      "clase": "orden_del_dia",
-      "identificador": "b59107ce7d85db131791",
       "fecha_documento_normalizada": null,
       "primera_deteccion": "2026-11-25T22:41:46+00:00",
       "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
