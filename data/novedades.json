@@ -1,8 +1,256 @@
 {
   "metodologia": "Índices oficiales; primera detección no equivale a fecha de publicación ni aprobación",
-  "ultima_consulta": "2026-12-17T03:21:33+00:00",
-  "nuevos_en_esta_consulta": 27,
+  "ultima_consulta": "2026-12-17T10:17:15+00:00",
+  "nuevos_en_esta_consulta": 19,
   "novedades": [
+    {
+      "titulo": "Orden del dia martes 1 de diciembre de 2026",
+      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-quinta/orden-del-dia/ordenes-del-dia-actuales/9800-orden-del-dia-martes-1-de-diciembre-de-2026/file",
+      "fuente": "Senado · Comisión Quinta",
+      "fuente_id": "senado-c5",
+      "clase": "orden_del_dia",
+      "identificador": "7d103e52c14a8bcebf7e",
+      "fecha_documento_normalizada": "2026-12-01",
+      "primera_deteccion": "2026-12-17T10:17:15+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-17T10:17:15+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-quinta/orden-del-dia/ordenes-del-dia-actuales/9800-orden-del-dia-martes-1-de-diciembre-de-2026/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
+    },
+    {
+      "titulo": "Agenda legislativa del 30 de noviembre al 04 de diciembre de 2026 1",
+      "url": "https://www.senado.gov.co/index.php/documentos/senado-prensa/agenda-legislativa-actual/9801-agenda-legislativa-del-30-de-noviembre-al-04-de-diciembre-de-2026-1",
+      "fuente": "Senado · Agenda legislativa",
+      "fuente_id": "senado-agenda",
+      "clase": "agenda",
+      "identificador": "95fd2346f0584dc0a829",
+      "fecha_documento_normalizada": "2026-12-04",
+      "primera_deteccion": "2026-12-17T10:17:15+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-17T10:17:15+00:00"
+    },
+    {
+      "titulo": "Orden del dia 2 de diciembre de 2026",
+      "url": "https://www.camara.gov.co/evento/orden-del-dia-2-de-diciembre-de-2026/",
+      "fuente": "Cámara · Eventos y órdenes del día",
+      "fuente_id": "camara-eventos",
+      "clase": "orden_del_dia",
+      "identificador": "5fc4cc00baa8a31b7352",
+      "fecha_documento_normalizada": "2026-12-02",
+      "primera_deteccion": "2026-12-17T10:17:15+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-17T10:17:15+00:00",
+      "documentos_adjuntos": [
+        "https://www.camara.gov.co/wp-content/uploads/2026/11/Orden-del-Dia-Sesion-COT-2-de-diciembre-2026_7-00am.pdf",
+        "https://intranet.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso.pdf",
+        "https://www.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso-1.pdf"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
+    },
+    {
+      "titulo": "Orden del dia 17 de noviembre de 2026",
+      "url": "https://www.camara.gov.co/evento/orden-del-dia-17-de-noviembre-de-2026/",
+      "fuente": "Cámara · Eventos y órdenes del día",
+      "fuente_id": "camara-eventos",
+      "clase": "orden_del_dia",
+      "identificador": "e7ba9b8d0cddc5932d32",
+      "fecha_documento_normalizada": "2026-11-17",
+      "primera_deteccion": "2026-12-17T10:17:15+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-17T10:17:15+00:00",
+      "documentos_adjuntos": [
+        "https://www.camara.gov.co/wp-content/uploads/2026/11/ORDEN-DEL-DIA-noviembre-17-de-2026.pdf",
+        "https://intranet.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso.pdf",
+        "https://www.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso-1.pdf"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
+    },
+    {
+      "titulo": "Orden del dia miercoles 18 de noviembre de 2026",
+      "url": "https://www.camara.gov.co/evento/orden-del-dia-miercoles-18-de-noviembre-de-2026/",
+      "fuente": "Cámara · Eventos y órdenes del día",
+      "fuente_id": "camara-eventos",
+      "clase": "orden_del_dia",
+      "identificador": "994c7e909836b7774e73",
+      "fecha_documento_normalizada": "2026-11-18",
+      "primera_deteccion": "2026-12-17T10:17:15+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-17T10:17:15+00:00",
+      "documentos_adjuntos": [
+        "https://www.camara.gov.co/wp-content/uploads/2026/11/ORDEN-DEL-DIA-noviembre-18-de-2026-ControlPolitico-1.pdf",
+        "https://intranet.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso.pdf",
+        "https://www.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso-1.pdf"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
+    },
+    {
+      "titulo": "Orden del dia miercoles 11 de noviembre de 2026 pl",
+      "url": "https://www.camara.gov.co/evento/orden-del-dia-miercoles-11-de-noviembre-de-2026-pl/",
+      "fuente": "Cámara · Eventos y órdenes del día",
+      "fuente_id": "camara-eventos",
+      "clase": "orden_del_dia",
+      "identificador": "2645ffdb0f618e424773",
+      "fecha_documento_normalizada": "2026-11-11",
+      "primera_deteccion": "2026-12-17T10:17:15+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-17T10:17:15+00:00",
+      "documentos_adjuntos": [
+        "https://www.camara.gov.co/wp-content/uploads/2026/11/ORDEN-DEL-DIA-MIERCOLES-11-DE-NOVIEMBRE-DE-2026-PL-1.pdf",
+        "https://intranet.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso.pdf",
+        "https://www.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso-1.pdf"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
+    },
+    {
+      "titulo": "Orden del dia 29 07 2025",
+      "url": "https://www.camara.gov.co/evento/orden-del-dia-29-07-2025/",
+      "fuente": "Cámara · Eventos y órdenes del día",
+      "fuente_id": "camara-eventos",
+      "clase": "orden_del_dia",
+      "identificador": "ea15149b7c223b6ce770",
+      "fecha_documento_normalizada": "2025-07-29",
+      "primera_deteccion": "2026-12-17T10:17:15+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+    },
+    {
+      "titulo": "Orden del dia plenaria 20 05 2026",
+      "url": "https://www.camara.gov.co/evento/orden-del-dia-plenaria-20-05-2026/",
+      "fuente": "Cámara · Eventos y órdenes del día",
+      "fuente_id": "camara-eventos",
+      "clase": "orden_del_dia",
+      "identificador": "e61ec199834b40aaff78",
+      "fecha_documento_normalizada": "2026-05-20",
+      "primera_deteccion": "2026-12-17T10:17:15+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+    },
+    {
+      "titulo": "Comision ii orden del dia miercoles 19 de noviembre de 2025",
+      "url": "https://www.camara.gov.co/evento/comision-ii-orden-del-dia-miercoles-19-de-noviembre-de-2025/",
+      "fuente": "Cámara · Eventos y órdenes del día",
+      "fuente_id": "camara-eventos",
+      "clase": "orden_del_dia",
+      "identificador": "ab39d62a7fce3946cb8f",
+      "fecha_documento_normalizada": "2025-11-19",
+      "primera_deteccion": "2026-12-17T10:17:15+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+    },
+    {
+      "titulo": "C 4 orden del dia para la sesion ordinaria del martes 25 de noviembre de 2025",
+      "url": "https://www.camara.gov.co/evento/c-4-orden-del-dia-para-la-sesion-ordinaria-del-martes-25-de-noviembre-de-2025/",
+      "fuente": "Cámara · Eventos y órdenes del día",
+      "fuente_id": "camara-eventos",
+      "clase": "orden_del_dia",
+      "identificador": "4d0a3be1069799bf0470",
+      "fecha_documento_normalizada": "2025-11-25",
+      "primera_deteccion": "2026-12-17T10:17:15+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+    },
+    {
+      "titulo": "Orden del dia martes 25 de noviembre de 2025",
+      "url": "https://www.camara.gov.co/evento/orden-del-dia-martes-25-de-noviembre-de-2025/",
+      "fuente": "Cámara · Eventos y órdenes del día",
+      "fuente_id": "camara-eventos",
+      "clase": "orden_del_dia",
+      "identificador": "7c9080c12f10348e4969",
+      "fecha_documento_normalizada": "2025-11-25",
+      "primera_deteccion": "2026-12-17T10:17:15+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+    },
+    {
+      "titulo": "Orden del dia martes 18 de noviembre",
+      "url": "https://www.camara.gov.co/evento/orden-del-dia-martes-18-de-noviembre/",
+      "fuente": "Cámara · Eventos y órdenes del día",
+      "fuente_id": "camara-eventos",
+      "clase": "orden_del_dia",
+      "identificador": "2732d4a0561d5a58383c",
+      "fecha_documento_normalizada": null,
+      "primera_deteccion": "2026-12-17T10:17:15+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+    },
+    {
+      "titulo": "C 4 citacion sesion conjunta para el miercoles 19 de noviembre de 2025 pl no 283 de 2025 camara 262 de 2025 senado lugar recinto salon eliptico del capitolio nacional",
+      "url": "https://www.camara.gov.co/evento/c-4-citacion-sesion-conjunta-para-el-miercoles-19-de-noviembre-de-2025-pl-no-283-de-2025-camara-262-de-2025-senado-lugar-recinto-salon-eliptico-del-capitolio-nacional/",
+      "fuente": "Cámara · Eventos y órdenes del día",
+      "fuente_id": "camara-eventos",
+      "clase": "orden_del_dia",
+      "identificador": "5a81e24d4f036c4b9d3e",
+      "fecha_documento_normalizada": "2025-11-19",
+      "primera_deteccion": "2026-12-17T10:17:15+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+    },
+    {
+      "titulo": "Orden del dia plenaria 19 11 2025",
+      "url": "https://www.camara.gov.co/evento/orden-del-dia-plenaria-19-11-2025/",
+      "fuente": "Cámara · Eventos y órdenes del día",
+      "fuente_id": "camara-eventos",
+      "clase": "orden_del_dia",
+      "identificador": "08227478be70980717c1",
+      "fecha_documento_normalizada": "2025-11-19",
+      "primera_deteccion": "2026-12-17T10:17:15+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+    },
+    {
+      "titulo": "C3 orden del dia sesion comisiones economicas conjutas 19 de noviembre de 2025",
+      "url": "https://www.camara.gov.co/evento/c3-orden-del-dia-sesion-comisiones-economicas-conjutas-19-de-noviembre-de-2025/",
+      "fuente": "Cámara · Eventos y órdenes del día",
+      "fuente_id": "camara-eventos",
+      "clase": "orden_del_dia",
+      "identificador": "7dcb34702da0a45ebddb",
+      "fecha_documento_normalizada": "2025-11-19",
+      "primera_deteccion": "2026-12-17T10:17:15+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+    },
+    {
+      "titulo": "Orden del dia miercoles 19 de noviembre de 2025",
+      "url": "https://www.camara.gov.co/evento/orden-del-dia-miercoles-19-de-noviembre-de-2025/",
+      "fuente": "Cámara · Eventos y órdenes del día",
+      "fuente_id": "camara-eventos",
+      "clase": "orden_del_dia",
+      "identificador": "7be385b77e25826942af",
+      "fecha_documento_normalizada": "2025-11-19",
+      "primera_deteccion": "2026-12-17T10:17:15+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+    },
+    {
+      "titulo": "Comision de etica y estatuto del congresista orden del dia 22 de octubre de 2025 2",
+      "url": "https://www.camara.gov.co/evento/comision-de-etica-y-estatuto-del-congresista-orden-del-dia-22-de-octubre-de-2025-2/",
+      "fuente": "Cámara · Eventos y órdenes del día",
+      "fuente_id": "camara-eventos",
+      "clase": "orden_del_dia",
+      "identificador": "d097c87696c2dffcac50",
+      "fecha_documento_normalizada": "2025-10-22",
+      "primera_deteccion": "2026-12-17T10:17:15+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+    },
+    {
+      "titulo": "Orden del dia plenaria 22 10 2025",
+      "url": "https://www.camara.gov.co/evento/orden-del-dia-plenaria-22-10-2025/",
+      "fuente": "Cámara · Eventos y órdenes del día",
+      "fuente_id": "camara-eventos",
+      "clase": "orden_del_dia",
+      "identificador": "c09b6baed2c1545fc63d",
+      "fecha_documento_normalizada": "2025-10-22",
+      "primera_deteccion": "2026-12-17T10:17:15+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+    },
+    {
+      "titulo": "Orden del dia plenaria 21 10 2025",
+      "url": "https://www.camara.gov.co/evento/orden-del-dia-plenaria-21-10-2025/",
+      "fuente": "Cámara · Eventos y órdenes del día",
+      "fuente_id": "camara-eventos",
+      "clase": "orden_del_dia",
+      "identificador": "70695acbeb1f4fd63245",
+      "fecha_documento_normalizada": "2025-10-21",
+      "primera_deteccion": "2026-12-17T10:17:15+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+    },
     {
       "titulo": "Orden del dia para la sesion conjunta del dia miercoles 04 de noviembre de 2026",
       "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-cuarta/orden-del-dia-16/9692-orden-del-dia-para-la-sesion-conjunta-del-dia-miercoles-04-de-noviembre-de-2026/file",
@@ -29,7 +277,13 @@
       "identificador": "868fcaaf87c4d7499a4f",
       "fecha_documento_normalizada": "2026-11-03",
       "primera_deteccion": "2026-12-17T03:21:33+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-17T10:17:15+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-cuarta/orden-del-dia-16/9691-orden-del-dia-para-la-sesion-conjunta-del-dia-miercoles-03-de-noviembre-de-2026/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "Orden del dia sesion 2 de diciembre de 2026",
@@ -9295,257 +9549,6 @@
       "identificador": "f68e35f540a34aa4979f",
       "fecha_documento_normalizada": "2025-10-27",
       "primera_deteccion": "2026-12-02T17:04:38+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
-    },
-    {
-      "titulo": "Gaceta 1970 · Senado de la República · 01/12/2026",
-      "url": "https://svrpubindc.imprenta.gov.co/senado/view/gestion/gacetasPublicas.xhtml",
-      "fuente": "Imprenta Nacional · Gacetas del Congreso",
-      "fuente_id": "gacetas",
-      "clase": "gaceta",
-      "identificador": "b7ec46c27915947c2bec",
-      "fecha_documento": "01/12/2026",
-      "fecha_documento_normalizada": "2026-12-01",
-      "primera_deteccion": "2026-12-02T17:04:38+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
-      "revisado_para_anexos": "2026-12-02T17:04:38+00:00"
-    },
-    {
-      "titulo": "Gaceta 1968 · Senado de la República · 01/12/2026",
-      "url": "https://svrpubindc.imprenta.gov.co/senado/view/gestion/gacetasPublicas.xhtml",
-      "fuente": "Imprenta Nacional · Gacetas del Congreso",
-      "fuente_id": "gacetas",
-      "clase": "gaceta",
-      "identificador": "346a65a0a95b88f67128",
-      "fecha_documento": "01/12/2026",
-      "fecha_documento_normalizada": "2026-12-01",
-      "primera_deteccion": "2026-12-02T17:04:38+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
-      "revisado_para_anexos": "2026-12-02T17:04:38+00:00"
-    },
-    {
-      "titulo": "Gaceta 1965 · Cámara de Representantes · 01/12/2026",
-      "url": "https://svrpubindc.imprenta.gov.co/senado/view/gestion/gacetasPublicas.xhtml",
-      "fuente": "Imprenta Nacional · Gacetas del Congreso",
-      "fuente_id": "gacetas",
-      "clase": "gaceta",
-      "identificador": "72e05ab087c325735856",
-      "fecha_documento": "01/12/2026",
-      "fecha_documento_normalizada": "2026-12-01",
-      "primera_deteccion": "2026-12-02T17:04:38+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
-      "revisado_para_anexos": "2026-12-02T17:04:38+00:00"
-    },
-    {
-      "titulo": "Gaceta 1964 · Senado de la República · 01/12/2026",
-      "url": "https://svrpubindc.imprenta.gov.co/senado/view/gestion/gacetasPublicas.xhtml",
-      "fuente": "Imprenta Nacional · Gacetas del Congreso",
-      "fuente_id": "gacetas",
-      "clase": "gaceta",
-      "identificador": "a659b2de4a35fa0ec19c",
-      "fecha_documento": "01/12/2026",
-      "fecha_documento_normalizada": "2026-12-01",
-      "primera_deteccion": "2026-12-02T17:04:38+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
-      "revisado_para_anexos": "2026-12-02T17:04:38+00:00"
-    },
-    {
-      "titulo": "Gaceta 1957 · Senado de la República · 30/11/2026",
-      "url": "https://svrpubindc.imprenta.gov.co/senado/view/gestion/gacetasPublicas.xhtml",
-      "fuente": "Imprenta Nacional · Gacetas del Congreso",
-      "fuente_id": "gacetas",
-      "clase": "gaceta",
-      "identificador": "8cb9d298d2e4919c79e7",
-      "fecha_documento": "30/11/2026",
-      "fecha_documento_normalizada": "2026-11-30",
-      "primera_deteccion": "2026-12-02T17:04:38+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
-      "revisado_para_anexos": "2026-12-02T17:04:38+00:00"
-    },
-    {
-      "titulo": "Orden del dia 2026 11 17 martes 17 de noviembre 2026 vot pls",
-      "url": "https://www.camara.gov.co/evento/orden-del-dia-2026-11-17-martes-17-de-noviembre-2026-vot-pls/",
-      "fuente": "Cámara · Eventos y órdenes del día",
-      "fuente_id": "camara-eventos",
-      "clase": "orden_del_dia",
-      "identificador": "bf53245d6581988ea9a8",
-      "fecha_documento_normalizada": "2026-11-17",
-      "primera_deteccion": "2026-12-01T21:39:04+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
-      "revisado_para_anexos": "2026-12-01T21:39:04+00:00",
-      "documentos_adjuntos": [
-        "https://www.camara.gov.co/wp-content/uploads/2026/11/ORDEN-DEL-DIA-MARTES-17-DE-NOVIEMBRE-DE-2026-PL.pdf",
-        "https://intranet.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso.pdf",
-        "https://www.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso-1.pdf"
-      ],
-      "referencias_proyectos": [],
-      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
-    },
-    {
-      "titulo": "Orden del dia noviembre 17 de 2026",
-      "url": "https://www.camara.gov.co/evento/orden-del-dia-noviembre-17-de-2026/",
-      "fuente": "Cámara · Eventos y órdenes del día",
-      "fuente_id": "camara-eventos",
-      "clase": "orden_del_dia",
-      "identificador": "54a98e29319742ed6e68",
-      "fecha_documento_normalizada": null,
-      "primera_deteccion": "2026-12-01T21:39:04+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
-    },
-    {
-      "titulo": "Orden del dia 29 de septiembre de 2026",
-      "url": "https://www.camara.gov.co/evento/orden-del-dia-29-de-septiembre-de-2026/",
-      "fuente": "Cámara · Eventos y órdenes del día",
-      "fuente_id": "camara-eventos",
-      "clase": "orden_del_dia",
-      "identificador": "1b741fb05d674e2bf453",
-      "fecha_documento_normalizada": "2026-09-29",
-      "primera_deteccion": "2026-12-01T21:39:04+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
-      "revisado_para_anexos": "2026-12-01T21:39:04+00:00",
-      "documentos_adjuntos": [
-        "https://www.camara.gov.co/wp-content/uploads/2026/09/ORDEN-DE-DIA-29-DE-SEPTIEMBRE-DE-2026-3.pdf",
-        "https://intranet.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso.pdf",
-        "https://www.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso-1.pdf"
-      ],
-      "referencias_proyectos": [],
-      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
-    },
-    {
-      "titulo": "Orden del dia 11 de agosto de 2026",
-      "url": "https://www.camara.gov.co/evento/orden-del-dia-11-de-agosto-de-2026/",
-      "fuente": "Cámara · Eventos y órdenes del día",
-      "fuente_id": "camara-eventos",
-      "clase": "orden_del_dia",
-      "identificador": "f497d0f31b30679296fa",
-      "fecha_documento_normalizada": "2026-08-11",
-      "primera_deteccion": "2026-12-01T21:39:04+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
-      "revisado_para_anexos": "2026-12-08T05:14:41+00:00",
-      "documentos_adjuntos": [
-        "https://www.camara.gov.co/wp-content/uploads/2026/08/ORDEN-DEL-DIA-MARTES-11-AGOSTO-2026-_Firmada_05.08.2026-1.pdf",
-        "https://intranet.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso.pdf",
-        "https://www.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso-1.pdf"
-      ],
-      "referencias_proyectos": [],
-      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
-    },
-    {
-      "titulo": "Orden del dia congreso pleno 07 08 2026",
-      "url": "https://www.camara.gov.co/evento/orden-del-dia-congreso-pleno-07-08-2026/",
-      "fuente": "Cámara · Eventos y órdenes del día",
-      "fuente_id": "camara-eventos",
-      "clase": "orden_del_dia",
-      "identificador": "a17a629b09003f1f7d0d",
-      "fecha_documento_normalizada": "2026-08-07",
-      "primera_deteccion": "2026-12-01T21:39:04+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
-      "revisado_para_anexos": "2026-12-08T16:56:54+00:00",
-      "documentos_adjuntos": [
-        "https://www.camara.gov.co/wp-content/uploads/2026/08/ORDEN-DEL-DIA-7-DE-AGOSTO-DE-2026-CONGRESO-PLENO.pdf",
-        "https://intranet.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso.pdf",
-        "https://www.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso-1.pdf"
-      ],
-      "referencias_proyectos": [],
-      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
-    },
-    {
-      "titulo": "Orden del dia abril 29 2026",
-      "url": "https://www.camara.gov.co/evento/orden-del-dia-abril-29-2026/",
-      "fuente": "Cámara · Eventos y órdenes del día",
-      "fuente_id": "camara-eventos",
-      "clase": "orden_del_dia",
-      "identificador": "aa3b8f7315f98439a44e",
-      "fecha_documento_normalizada": null,
-      "primera_deteccion": "2026-12-01T21:39:04+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
-    },
-    {
-      "titulo": "Orden del dia plenaria 28 04 2026",
-      "url": "https://www.camara.gov.co/evento/orden-del-dia-plenaria-28-04-2026/",
-      "fuente": "Cámara · Eventos y órdenes del día",
-      "fuente_id": "camara-eventos",
-      "clase": "orden_del_dia",
-      "identificador": "8d0a32ef0aae0e4b4e70",
-      "fecha_documento_normalizada": "2026-04-28",
-      "primera_deteccion": "2026-12-01T21:39:04+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
-    },
-    {
-      "titulo": "Orden del dia plenaria 03 12 2025",
-      "url": "https://www.camara.gov.co/evento/orden-del-dia-plenaria-03-12-2025/",
-      "fuente": "Cámara · Eventos y órdenes del día",
-      "fuente_id": "camara-eventos",
-      "clase": "orden_del_dia",
-      "identificador": "4f98d9b20ba286f01c33",
-      "fecha_documento_normalizada": "2025-12-03",
-      "primera_deteccion": "2026-12-01T21:39:04+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
-    },
-    {
-      "titulo": "Orden del dia sesiones conjuntas diciembre 01 2025",
-      "url": "https://www.camara.gov.co/evento/orden-del-dia-sesiones-conjuntas-diciembre-01-2025/",
-      "fuente": "Cámara · Eventos y órdenes del día",
-      "fuente_id": "camara-eventos",
-      "clase": "orden_del_dia",
-      "identificador": "e2c7287a057c0d56e22f",
-      "fecha_documento_normalizada": null,
-      "primera_deteccion": "2026-12-01T21:39:04+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
-    },
-    {
-      "titulo": "Orden del dia 2025 12 02 martes 2 de diciembre de 2025 debate propo 034 y votac pls",
-      "url": "https://www.camara.gov.co/evento/orden-del-dia-2025-12-02-martes-2-de-diciembre-de-2025-debate-propo-034-y-votac-pls/",
-      "fuente": "Cámara · Eventos y órdenes del día",
-      "fuente_id": "camara-eventos",
-      "clase": "orden_del_dia",
-      "identificador": "04db2b83c0779a8f182c",
-      "fecha_documento_normalizada": "2025-12-02",
-      "primera_deteccion": "2026-12-01T21:39:04+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
-    },
-    {
-      "titulo": "Orden del dia martes 25 de noviembre de 2025 2",
-      "url": "https://www.camara.gov.co/evento/orden-del-dia-martes-25-de-noviembre-de-2025-2/",
-      "fuente": "Cámara · Eventos y órdenes del día",
-      "fuente_id": "camara-eventos",
-      "clase": "orden_del_dia",
-      "identificador": "5135246788a2055abd99",
-      "fecha_documento_normalizada": "2025-11-25",
-      "primera_deteccion": "2026-12-01T21:39:04+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
-    },
-    {
-      "titulo": "Agenda comision tercera semana comprendida entre el 24 de noviembre de 2025 al 28 de noviembre de 2025",
-      "url": "https://www.camara.gov.co/evento/agenda-comision-tercera-semana-comprendida-entre-el-24-de-noviembre-de-2025-al-28-de-noviembre-de-2025/",
-      "fuente": "Cámara · Eventos y órdenes del día",
-      "fuente_id": "camara-eventos",
-      "clase": "orden_del_dia",
-      "identificador": "dede5905c519f73b1426",
-      "fecha_documento_normalizada": "2025-11-24",
-      "primera_deteccion": "2026-12-01T21:39:04+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
-    },
-    {
-      "titulo": "C 4 orden del dia para la sesion ordinaria del miercoles 26 de noviembre de 2025",
-      "url": "https://www.camara.gov.co/evento/c-4-orden-del-dia-para-la-sesion-ordinaria-del-miercoles-26-de-noviembre-de-2025/",
-      "fuente": "Cámara · Eventos y órdenes del día",
-      "fuente_id": "camara-eventos",
-      "clase": "orden_del_dia",
-      "identificador": "08fe9f40ccc17d96b3f3",
-      "fecha_documento_normalizada": "2025-11-26",
-      "primera_deteccion": "2026-12-01T21:39:04+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
-    },
-    {
-      "titulo": "Orden del dia 2025 11 25 martes 25 de noviembre de 2025 votac pls",
-      "url": "https://www.camara.gov.co/evento/orden-del-dia-2025-11-25-martes-25-de-noviembre-de-2025-votac-pls/",
-      "fuente": "Cámara · Eventos y órdenes del día",
-      "fuente_id": "camara-eventos",
-      "clase": "orden_del_dia",
-      "identificador": "bd9dd7ffb022bd34081f",
-      "fecha_documento_normalizada": "2025-11-25",
-      "primera_deteccion": "2026-12-01T21:39:04+00:00",
       "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
     }
   ]
