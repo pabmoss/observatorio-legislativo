@@ -1,8 +1,123 @@
 {
   "metodologia": "Índices oficiales; primera detección no equivale a fecha de publicación ni aprobación",
-  "ultima_consulta": "2026-12-18T11:39:29+00:00",
-  "nuevos_en_esta_consulta": 6,
+  "ultima_consulta": "2026-12-18T16:57:17+00:00",
+  "nuevos_en_esta_consulta": 7,
   "novedades": [
+    {
+      "titulo": "C4 orden del dia para la sesion conjunta del martes 11 de agosto de 2026 salon eliptico del capitolio nacional hora 1000 a m",
+      "url": "https://www.camara.gov.co/evento/c4-orden-del-dia-para-la-sesion-conjunta-del-martes-11-de-agosto-de-2026-salon-eliptico-del-capitolio-nacional-hora-1000-a-m/",
+      "fuente": "Cámara · Eventos y órdenes del día",
+      "fuente_id": "camara-eventos",
+      "clase": "orden_del_dia",
+      "identificador": "94f7bd51e4f3d8084e6b",
+      "fecha_documento_normalizada": "2026-08-11",
+      "primera_deteccion": "2026-12-18T16:57:17+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-18T16:57:17+00:00",
+      "documentos_adjuntos": [
+        "https://www.camara.gov.co/wp-content/uploads/2026/08/ORDEN-DEL-DIA-PRESENTACION-PGN-2027-1X.pdf",
+        "https://www.camara.gov.co/wp-content/uploads/2026/08/Circular-01-Sesion-Comisiones-Economicas-Conjuntas-2-1.pdf",
+        "https://www.camara.gov.co/wp-content/uploads/2026/08/Circular-02-SESIONES-CONJUNTAS-.pdf",
+        "https://intranet.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso.pdf",
+        "https://www.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso-1.pdf"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
+    },
+    {
+      "titulo": "Orden del dia agosto 11 de 2026",
+      "url": "https://www.camara.gov.co/evento/orden-del-dia-agosto-11-de-2026/",
+      "fuente": "Cámara · Eventos y órdenes del día",
+      "fuente_id": "camara-eventos",
+      "clase": "orden_del_dia",
+      "identificador": "7f2e000ad587b095075c",
+      "fecha_documento_normalizada": null,
+      "primera_deteccion": "2026-12-18T16:57:17+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+    },
+    {
+      "titulo": "Orden del dia plenaria 11 08 2026",
+      "url": "https://www.camara.gov.co/evento/orden-del-dia-plenaria-11-08-2026/",
+      "fuente": "Cámara · Eventos y órdenes del día",
+      "fuente_id": "camara-eventos",
+      "clase": "orden_del_dia",
+      "identificador": "54ba40fd05a21a817e6b",
+      "fecha_documento_normalizada": "2026-08-11",
+      "primera_deteccion": "2026-12-18T16:57:17+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-18T16:57:17+00:00",
+      "documentos_adjuntos": [
+        "https://www.camara.gov.co/wp-content/uploads/2026/08/Plenaria-Orden-del-Dia-Proyectos-2026-08-11.pdf",
+        "https://intranet.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso.pdf",
+        "https://www.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso-1.pdf"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
+    },
+    {
+      "titulo": "C3 orden del dia sesion conjunta 11 de agosto de 2026",
+      "url": "https://www.camara.gov.co/evento/c3-orden-del-dia-sesion-conjunta-11-de-agosto-de-2026/",
+      "fuente": "Cámara · Eventos y órdenes del día",
+      "fuente_id": "camara-eventos",
+      "clase": "orden_del_dia",
+      "identificador": "676a25ac5af2d70c29dd",
+      "fecha_documento_normalizada": "2026-08-11",
+      "primera_deteccion": "2026-12-18T16:57:17+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-18T16:57:17+00:00",
+      "documentos_adjuntos": [
+        "https://www.camara.gov.co/wp-content/uploads/2026/08/ORDEN-DEL-DIA-PRESENTACION-PGN-2026-1-1.docx.-1-1-1.pdf",
+        "https://intranet.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso.pdf",
+        "https://www.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso-1.pdf"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
+    },
+    {
+      "titulo": "Orden del dia plenaria 09 06 2026",
+      "url": "https://www.camara.gov.co/evento/orden-del-dia-plenaria-09-06-2026/",
+      "fuente": "Cámara · Eventos y órdenes del día",
+      "fuente_id": "camara-eventos",
+      "clase": "orden_del_dia",
+      "identificador": "16734a106b30e785e254",
+      "fecha_documento_normalizada": "2026-06-09",
+      "primera_deteccion": "2026-12-18T16:57:17+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-18T16:57:17+00:00",
+      "documentos_adjuntos": [
+        "https://www.camara.gov.co/wp-content/uploads/2026/06/Plenaria-Orden-del-Dia-Proyectos-2026-06-09-1.pdf",
+        "https://intranet.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso.pdf",
+        "https://www.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso-1.pdf"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
+    },
+    {
+      "titulo": "Gaceta 2035 · Senado de la República · 18/12/2026",
+      "url": "https://svrpubindc.imprenta.gov.co/senado/view/gestion/gacetasPublicas.xhtml",
+      "fuente": "Imprenta Nacional · Gacetas del Congreso",
+      "fuente_id": "gacetas",
+      "clase": "gaceta",
+      "identificador": "0d8ef3411caa28ec3dc1",
+      "fecha_documento": "18/12/2026",
+      "fecha_documento_normalizada": "2026-12-18",
+      "primera_deteccion": "2026-12-18T16:57:17+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-18T16:57:17+00:00"
+    },
+    {
+      "titulo": "Gaceta 2034 · Senado de la República · 18/12/2026",
+      "url": "https://svrpubindc.imprenta.gov.co/senado/view/gestion/gacetasPublicas.xhtml",
+      "fuente": "Imprenta Nacional · Gacetas del Congreso",
+      "fuente_id": "gacetas",
+      "clase": "gaceta",
+      "identificador": "5b87b350cf4e4018a769",
+      "fecha_documento": "18/12/2026",
+      "fecha_documento_normalizada": "2026-12-18",
+      "primera_deteccion": "2026-12-18T16:57:17+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-18T16:57:17+00:00"
+    },
     {
       "titulo": "C 4 orden del dia para la sesion ordinaria del miercoles 03 de junio de 2026 recinto de la comision cuarta victor renan barco lopez",
       "url": "https://www.camara.gov.co/evento/c-4-orden-del-dia-para-la-sesion-ordinaria-del-miercoles-03-de-junio-de-2026-recinto-de-la-comision-cuarta-victor-renan-barco-lopez/",
@@ -202,7 +317,15 @@
       "identificador": "599e864084ee1b17a51c",
       "fecha_documento_normalizada": "2026-06-03",
       "primera_deteccion": "2026-12-18T05:40:30+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-18T16:57:17+00:00",
+      "documentos_adjuntos": [
+        "https://www.camara.gov.co/wp-content/uploads/2026/06/Plenaria-Orden-del-Dia-Proyectos-2026-06-03-2.pdf",
+        "https://intranet.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso.pdf",
+        "https://www.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso-1.pdf"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "Agenda comision tercera semana comprendida entre el 04 de mayo de 2026 al 8 de mayo de 2026",
@@ -9596,107 +9719,6 @@
       "clase": "orden_del_dia",
       "identificador": "2a133f9a795627279190",
       "fecha_documento_normalizada": null,
-      "primera_deteccion": "2026-12-02T17:04:38+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
-    },
-    {
-      "titulo": "Orden del dia miercoles 14 de octubre de 2026 propos 04 010 y 014 min ambiente presupuesto",
-      "url": "https://www.camara.gov.co/evento/orden-del-dia-miercoles-14-de-octubre-de-2026-propos-04-010-y-014-min-ambiente-presupuesto/",
-      "fuente": "Cámara · Eventos y órdenes del día",
-      "fuente_id": "camara-eventos",
-      "clase": "orden_del_dia",
-      "identificador": "c61230600602a6445412",
-      "fecha_documento_normalizada": "2026-10-14",
-      "primera_deteccion": "2026-12-02T17:04:38+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
-      "revisado_para_anexos": "2026-12-06T08:08:44+00:00",
-      "documentos_adjuntos": [
-        "https://www.camara.gov.co/wp-content/uploads/2026/10/Orden-del-Dia-Miercoles-14-de-octubre-de-2026-Propos-04-010-014-y-027-MIN-AMBIENTE-Presupuesto.pdf",
-        "https://intranet.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso.pdf",
-        "https://www.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso-1.pdf"
-      ],
-      "referencias_proyectos": [],
-      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
-    },
-    {
-      "titulo": "Orden del dia martes 13 de octubre pl 010 y 575 de 2026",
-      "url": "https://www.camara.gov.co/evento/orden-del-dia-martes-13-de-octubre-pl-010-y-575-de-2026/",
-      "fuente": "Cámara · Eventos y órdenes del día",
-      "fuente_id": "camara-eventos",
-      "clase": "orden_del_dia",
-      "identificador": "35bc0bb8c37c3c1f1714",
-      "fecha_documento_normalizada": null,
-      "primera_deteccion": "2026-12-02T17:04:38+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
-    },
-    {
-      "titulo": "Orden del dia septiembre 22 de 2026",
-      "url": "https://www.camara.gov.co/evento/orden-del-dia-septiembre-22-de-2026/",
-      "fuente": "Cámara · Eventos y órdenes del día",
-      "fuente_id": "camara-eventos",
-      "clase": "orden_del_dia",
-      "identificador": "d7da911787e201da2ddf",
-      "fecha_documento_normalizada": null,
-      "primera_deteccion": "2026-12-02T17:04:38+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
-    },
-    {
-      "titulo": "Comision ii orden del dia martes 22 de septiembre de 2026",
-      "url": "https://www.camara.gov.co/evento/comision-ii-orden-del-dia-martes-22-de-septiembre-de-2026/",
-      "fuente": "Cámara · Eventos y órdenes del día",
-      "fuente_id": "camara-eventos",
-      "clase": "orden_del_dia",
-      "identificador": "5aed7e0992df855d227d",
-      "fecha_documento_normalizada": "2026-09-22",
-      "primera_deteccion": "2026-12-02T17:04:38+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
-      "revisado_para_anexos": "2026-12-07T16:17:41+00:00",
-      "documentos_adjuntos": [
-        "https://www.camara.gov.co/wp-content/uploads/2026/09/COMISION-II-ORDEN-DEL-DIA-MARTES-22-DE-SEPTIEMBRE-DE-2026-1.pdf",
-        "https://intranet.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso.pdf",
-        "https://www.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso-1.pdf"
-      ],
-      "referencias_proyectos": [],
-      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
-    },
-    {
-      "titulo": "Orden del dia septiembre 23 de 2026",
-      "url": "https://www.camara.gov.co/evento/orden-del-dia-septiembre-23-de-2026/",
-      "fuente": "Cámara · Eventos y órdenes del día",
-      "fuente_id": "camara-eventos",
-      "clase": "orden_del_dia",
-      "identificador": "dc64005124e46542863d",
-      "fecha_documento_normalizada": null,
-      "primera_deteccion": "2026-12-02T17:04:38+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
-    },
-    {
-      "titulo": "Orden del dia 23 de septiembre de 2026",
-      "url": "https://www.camara.gov.co/evento/orden-del-dia-23-de-septiembre-de-2026/",
-      "fuente": "Cámara · Eventos y órdenes del día",
-      "fuente_id": "camara-eventos",
-      "clase": "orden_del_dia",
-      "identificador": "5503df6efbaaecf8ebc7",
-      "fecha_documento_normalizada": "2026-09-23",
-      "primera_deteccion": "2026-12-02T17:04:38+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
-      "revisado_para_anexos": "2026-12-07T04:35:11+00:00",
-      "documentos_adjuntos": [
-        "https://www.camara.gov.co/wp-content/uploads/2026/09/Orden-del-dia-septiembre-23.pdf",
-        "https://intranet.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso.pdf",
-        "https://www.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso-1.pdf"
-      ],
-      "referencias_proyectos": [],
-      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
-    },
-    {
-      "titulo": "Orden del dia 22 de septiembre de 2026",
-      "url": "https://www.camara.gov.co/evento/orden-del-dia-22-de-septiembre-de-2026/",
-      "fuente": "Cámara · Eventos y órdenes del día",
-      "fuente_id": "camara-eventos",
-      "clase": "orden_del_dia",
-      "identificador": "481967bfcff91116561f",
-      "fecha_documento_normalizada": "2026-09-22",
       "primera_deteccion": "2026-12-02T17:04:38+00:00",
       "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
     }
