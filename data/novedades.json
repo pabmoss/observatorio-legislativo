@@ -1,8 +1,99 @@
 {
   "metodologia": "Índices oficiales; primera detección no equivale a fecha de publicación ni aprobación",
-  "ultima_consulta": "2026-12-22T10:45:08+00:00",
-  "nuevos_en_esta_consulta": 0,
+  "ultima_consulta": "2026-12-22T17:44:48+00:00",
+  "nuevos_en_esta_consulta": 7,
   "novedades": [
+    {
+      "titulo": "Gaceta 2027 · Cámara de Representantes · 27/12/2026",
+      "url": "https://svrpubindc.imprenta.gov.co/senado/view/gestion/gacetasPublicas.xhtml",
+      "fuente": "Imprenta Nacional · Gacetas del Congreso",
+      "fuente_id": "gacetas",
+      "clase": "gaceta",
+      "identificador": "cfb27b9e5de325415286",
+      "fecha_documento": "27/12/2026",
+      "fecha_documento_normalizada": "2026-12-27",
+      "primera_deteccion": "2026-12-22T17:44:48+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-22T17:44:48+00:00"
+    },
+    {
+      "titulo": "Gaceta 2063 · Senado de la República · 21/12/2026",
+      "url": "https://svrpubindc.imprenta.gov.co/senado/view/gestion/gacetasPublicas.xhtml",
+      "fuente": "Imprenta Nacional · Gacetas del Congreso",
+      "fuente_id": "gacetas",
+      "clase": "gaceta",
+      "identificador": "ff48965ded0d4b198ea9",
+      "fecha_documento": "21/12/2026",
+      "fecha_documento_normalizada": "2026-12-21",
+      "primera_deteccion": "2026-12-22T17:44:48+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-22T17:44:48+00:00"
+    },
+    {
+      "titulo": "Gaceta 2062 · Senado de la República · 21/12/2026",
+      "url": "https://svrpubindc.imprenta.gov.co/senado/view/gestion/gacetasPublicas.xhtml",
+      "fuente": "Imprenta Nacional · Gacetas del Congreso",
+      "fuente_id": "gacetas",
+      "clase": "gaceta",
+      "identificador": "d9844eaa80d745630928",
+      "fecha_documento": "21/12/2026",
+      "fecha_documento_normalizada": "2026-12-21",
+      "primera_deteccion": "2026-12-22T17:44:48+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-22T17:44:48+00:00"
+    },
+    {
+      "titulo": "Gaceta 2054 · Cámara de Representantes · 21/12/2026",
+      "url": "https://svrpubindc.imprenta.gov.co/senado/view/gestion/gacetasPublicas.xhtml",
+      "fuente": "Imprenta Nacional · Gacetas del Congreso",
+      "fuente_id": "gacetas",
+      "clase": "gaceta",
+      "identificador": "ad5e9d2e44c29044ac18",
+      "fecha_documento": "21/12/2026",
+      "fecha_documento_normalizada": "2026-12-21",
+      "primera_deteccion": "2026-12-22T17:44:48+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-22T17:44:48+00:00"
+    },
+    {
+      "titulo": "Gaceta 2053 · Senado de la República · 21/12/2026",
+      "url": "https://svrpubindc.imprenta.gov.co/senado/view/gestion/gacetasPublicas.xhtml",
+      "fuente": "Imprenta Nacional · Gacetas del Congreso",
+      "fuente_id": "gacetas",
+      "clase": "gaceta",
+      "identificador": "f1944ada401d84e5f69a",
+      "fecha_documento": "21/12/2026",
+      "fecha_documento_normalizada": "2026-12-21",
+      "primera_deteccion": "2026-12-22T17:44:48+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-22T17:44:48+00:00"
+    },
+    {
+      "titulo": "Gaceta 2039 · Senado de la República · 18/12/2026",
+      "url": "https://svrpubindc.imprenta.gov.co/senado/view/gestion/gacetasPublicas.xhtml",
+      "fuente": "Imprenta Nacional · Gacetas del Congreso",
+      "fuente_id": "gacetas",
+      "clase": "gaceta",
+      "identificador": "09aa90ec398014f5411b",
+      "fecha_documento": "18/12/2026",
+      "fecha_documento_normalizada": "2026-12-18",
+      "primera_deteccion": "2026-12-22T17:44:48+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-22T17:44:48+00:00"
+    },
+    {
+      "titulo": "Gaceta 2038 · Senado de la República · 18/12/2026",
+      "url": "https://svrpubindc.imprenta.gov.co/senado/view/gestion/gacetasPublicas.xhtml",
+      "fuente": "Imprenta Nacional · Gacetas del Congreso",
+      "fuente_id": "gacetas",
+      "clase": "gaceta",
+      "identificador": "0118a570541251fed6db",
+      "fecha_documento": "18/12/2026",
+      "fecha_documento_normalizada": "2026-12-18",
+      "primera_deteccion": "2026-12-22T17:44:48+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-22T17:44:48+00:00"
+    },
     {
       "titulo": "C3 orden del dia sesion ordinaria 19 de mayo de 2026",
       "url": "https://www.camara.gov.co/evento/c3-orden-del-dia-sesion-ordinaria-19-de-mayo-de-2026/",
@@ -10546,85 +10637,6 @@
       "fecha_documento_normalizada": "2025-10-28",
       "primera_deteccion": "2026-12-03T18:48:24+00:00",
       "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
-    },
-    {
-      "titulo": "Orden del dia para el martes 21 de octubre de 2025",
-      "url": "https://www.camara.gov.co/evento/orden-del-dia-para-el-martes-21-de-octubre-de-2025/",
-      "fuente": "Cámara · Eventos y órdenes del día",
-      "fuente_id": "camara-eventos",
-      "clase": "orden_del_dia",
-      "identificador": "856b560ee289282219b4",
-      "fecha_documento_normalizada": "2025-10-21",
-      "primera_deteccion": "2026-12-03T18:48:24+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
-    },
-    {
-      "titulo": "Comision primera constitucional permanente orden del dia citacion a funcionarios 4",
-      "url": "https://www.camara.gov.co/evento/comision-primera-constitucional-permanente-orden-del-dia-citacion-a-funcionarios-4/",
-      "fuente": "Cámara · Eventos y órdenes del día",
-      "fuente_id": "camara-eventos",
-      "clase": "orden_del_dia",
-      "identificador": "9280326bda1c4b579dd7",
-      "fecha_documento_normalizada": null,
-      "primera_deteccion": "2026-12-03T18:48:24+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
-    },
-    {
-      "titulo": "Comision septima constitucional permanente orden del dia miercoles 01 de octubre de 2025",
-      "url": "https://www.camara.gov.co/evento/comision-septima-constitucional-permanente-orden-del-dia-miercoles-01-de-octubre-de-2025/",
-      "fuente": "Cámara · Eventos y órdenes del día",
-      "fuente_id": "camara-eventos",
-      "clase": "orden_del_dia",
-      "identificador": "ad68ffd68a3c18aef3f5",
-      "fecha_documento_normalizada": "2025-10-01",
-      "primera_deteccion": "2026-12-03T18:48:24+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
-    },
-    {
-      "titulo": "Comision segunda o de relaciones internacionales comision ii orden del dia miercoles 1 de octubre de 2025",
-      "url": "https://www.camara.gov.co/evento/comision-segunda-o-de-relaciones-internacionales-comision-ii-orden-del-dia-miercoles-1-de-octubre-de-2025/",
-      "fuente": "Cámara · Eventos y órdenes del día",
-      "fuente_id": "camara-eventos",
-      "clase": "orden_del_dia",
-      "identificador": "7c90dad14c8c2e6466ce",
-      "fecha_documento_normalizada": "2025-10-01",
-      "primera_deteccion": "2026-12-03T18:48:24+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
-    },
-    {
-      "titulo": "Ordenamiento territorial orden del dia sesion cot 01 octubre 2025",
-      "url": "https://www.camara.gov.co/evento/ordenamiento-territorial-orden-del-dia-sesion-cot-01-octubre-2025/",
-      "fuente": "Cámara · Eventos y órdenes del día",
-      "fuente_id": "camara-eventos",
-      "clase": "orden_del_dia",
-      "identificador": "c04a76c6ad822ff9edaf",
-      "fecha_documento_normalizada": "2025-10-01",
-      "primera_deteccion": "2026-12-03T18:48:24+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
-    },
-    {
-      "titulo": "Vigilancia y seguimiento al organismo electoral c3 orden del dia sesion ordinaria 01 de octubre de 2025",
-      "url": "https://www.camara.gov.co/evento/vigilancia-y-seguimiento-al-organismo-electoral-c3-orden-del-dia-sesion-ordinaria-01-de-octubre-de-2025/",
-      "fuente": "Cámara · Eventos y órdenes del día",
-      "fuente_id": "camara-eventos",
-      "clase": "orden_del_dia",
-      "identificador": "30bfb55b546940b7fd0c",
-      "fecha_documento_normalizada": "2025-10-01",
-      "primera_deteccion": "2026-12-03T18:48:24+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
-    },
-    {
-      "titulo": "Gaceta 1976 · Senado de la República · 02/12/2026",
-      "url": "https://svrpubindc.imprenta.gov.co/senado/view/gestion/gacetasPublicas.xhtml",
-      "fuente": "Imprenta Nacional · Gacetas del Congreso",
-      "fuente_id": "gacetas",
-      "clase": "gaceta",
-      "identificador": "202320d89b749b72dfc7",
-      "fecha_documento": "02/12/2026",
-      "fecha_documento_normalizada": "2026-12-02",
-      "primera_deteccion": "2026-12-03T18:48:24+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
-      "revisado_para_anexos": "2026-12-03T18:48:24+00:00"
     }
   ]
 }
