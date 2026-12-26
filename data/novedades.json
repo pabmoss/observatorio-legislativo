@@ -1,8 +1,46 @@
 {
   "metodologia": "Índices oficiales; primera detección no equivale a fecha de publicación ni aprobación",
-  "ultima_consulta": "2026-12-26T19:09:31+00:00",
-  "nuevos_en_esta_consulta": 3,
+  "ultima_consulta": "2026-12-26T22:53:14+00:00",
+  "nuevos_en_esta_consulta": 2,
   "novedades": [
+    {
+      "titulo": "Comision ii orden del dia miercoles 14 de octubre de 2026",
+      "url": "https://www.camara.gov.co/evento/comision-ii-orden-del-dia-miercoles-14-de-octubre-de-2026/",
+      "fuente": "Cámara · Eventos y órdenes del día",
+      "fuente_id": "camara-eventos",
+      "clase": "orden_del_dia",
+      "identificador": "21c87fc78a65db961b83",
+      "fecha_documento_normalizada": "2026-10-14",
+      "primera_deteccion": "2026-12-26T22:53:14+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-26T22:53:14+00:00",
+      "documentos_adjuntos": [
+        "https://www.camara.gov.co/wp-content/uploads/2026/10/COMISION-II-ORDEN-DEL-DIA-MIERCOLES-14-DE-OCTUBRE-2026.pdf",
+        "https://intranet.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso.pdf",
+        "https://www.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso-1.pdf"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
+    },
+    {
+      "titulo": "C3 orden del dia sesion ordinaria 13 de octubre de 2026 debate de control politico",
+      "url": "https://www.camara.gov.co/evento/c3-orden-del-dia-sesion-ordinaria-13-de-octubre-de-2026-debate-de-control-politico/",
+      "fuente": "Cámara · Eventos y órdenes del día",
+      "fuente_id": "camara-eventos",
+      "clase": "orden_del_dia",
+      "identificador": "5537a26384baa6af60c5",
+      "fecha_documento_normalizada": "2026-10-13",
+      "primera_deteccion": "2026-12-26T22:53:14+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-26T22:53:14+00:00",
+      "documentos_adjuntos": [
+        "https://www.camara.gov.co/wp-content/uploads/2026/10/ORDEN-DEL-DIA-13-DE-OCTUBRE-2026.pdf",
+        "https://intranet.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso.pdf",
+        "https://www.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso-1.pdf"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
+    },
     {
       "titulo": "Orden del dia plenaria 13 10 2026",
       "url": "https://www.camara.gov.co/evento/orden-del-dia-plenaria-13-10-2026/",
@@ -8351,7 +8389,13 @@
       "identificador": "e007e2e99dde30497629",
       "fecha_documento_normalizada": "2024-10-22",
       "primera_deteccion": "2026-12-05T18:28:25+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-26T22:53:14+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2024-13/8481-17-orden-del-dia-para-el-martes-22-de-octubre-de-2024-or-pl-y-aprob-acta-11-acta-16-todos/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "Audiencias públicas territoriales Proyecto de Ley de Competitividad - Yopal ( jpeg, 312 KB )",
@@ -8429,7 +8473,13 @@
       "identificador": "591e23b26de60564a69d",
       "fecha_documento_normalizada": "2024-10-03",
       "primera_deteccion": "2026-12-05T09:45:35+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-26T22:53:14+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2024-13/8413-15-orden-del-dia-jueves-03-de-octubre-de-2024-cp-prop-12-stander-quilichao-acta-14/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "13 orden del dia miercoles 25 sep2024 cp prop 06 asbesto sibate acta 12 3",
@@ -8451,7 +8501,13 @@
       "identificador": "a44602b90adfbad88fe0",
       "fecha_documento_normalizada": "2024-10-01",
       "primera_deteccion": "2026-12-05T09:45:35+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-26T22:53:14+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2024-13/8412-14-orden-del-dia-martes-01-de-octubre-de-2024-or-pl-y-aprob-actas-8-9-10-acta-13/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "11 orden del dia miercoles 18 de septiembre de 2024 cp cnsc acta 10 2",
@@ -8462,7 +8518,13 @@
       "identificador": "6a5541b8c71f9e82fd41",
       "fecha_documento_normalizada": "2024-09-18",
       "primera_deteccion": "2026-12-05T09:45:35+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-26T22:53:14+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2024-13/8409-11-orden-del-dia-miercoles-18-de-septiembre-de-2024-cp-cnsc-acta-10-2/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "12 orden del dia martes 24 de septiembre de 2024 or pl y aprob acta 7 acta 11 3",
@@ -8473,7 +8535,13 @@
       "identificador": "5e0f2a0f90d4bcc99e97",
       "fecha_documento_normalizada": "2024-09-24",
       "primera_deteccion": "2026-12-05T09:45:35+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-26T22:53:14+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2024-13/8410-12-orden-del-dia-martes-24-de-septiembre-de-2024-or-pl-y-aprob-acta-7-acta-11-3/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "10 orden del dia miercoles 11 de septiembre de 2024 aprob in presupuesto 3 acta 09 2",
@@ -11172,36 +11240,6 @@
       ],
       "referencias_proyectos": [],
       "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
-    },
-    {
-      "titulo": "Orden del dia plenaria 03 11 2026",
-      "url": "https://www.camara.gov.co/evento/orden-del-dia-plenaria-03-11-2026/",
-      "fuente": "Cámara · Eventos y órdenes del día",
-      "fuente_id": "camara-eventos",
-      "clase": "orden_del_dia",
-      "identificador": "218874890f6f72d052db",
-      "fecha_documento_normalizada": "2026-11-03",
-      "primera_deteccion": "2026-12-03T18:48:24+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
-      "revisado_para_anexos": "2026-12-06T00:32:40+00:00",
-      "documentos_adjuntos": [
-        "https://www.camara.gov.co/wp-content/uploads/2026/11/Aplazamiento-y-orden-del-dia-1.pdf",
-        "https://intranet.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso.pdf",
-        "https://www.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso-1.pdf"
-      ],
-      "referencias_proyectos": [],
-      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
-    },
-    {
-      "titulo": "Orden del dia noviembre 03 de 2026",
-      "url": "https://www.camara.gov.co/evento/orden-del-dia-noviembre-03-de-2026/",
-      "fuente": "Cámara · Eventos y órdenes del día",
-      "fuente_id": "camara-eventos",
-      "clase": "orden_del_dia",
-      "identificador": "8eb8a8c99d53cd29cd44",
-      "fecha_documento_normalizada": null,
-      "primera_deteccion": "2026-12-03T18:48:24+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
     }
   ]
 }
