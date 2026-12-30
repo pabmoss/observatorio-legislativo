@@ -1,7 +1,7 @@
 {
   "metodologia": "Índices oficiales; primera detección no equivale a fecha de publicación ni aprobación",
-  "ultima_consulta": "2026-12-30T11:14:36+00:00",
-  "nuevos_en_esta_consulta": 3,
+  "ultima_consulta": "2026-12-30T18:35:46+00:00",
+  "nuevos_en_esta_consulta": 0,
   "novedades": [
     {
       "titulo": "Orden del dia sesio n conjunta comisiones terceras y cuartas jueves 03 de diciembre de 2026",
@@ -4403,7 +4403,13 @@
       "identificador": "a336b70faffd92fe8a7a",
       "fecha_documento_normalizada": "2023-04-12",
       "primera_deteccion": "2026-12-16T16:09:30+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-30T18:35:46+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-primera/orden-del-dia-1/7030-orden-del-dia-12-de-abril-de-2023/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "Orden del dia 31 de marzo de 2023",
@@ -4414,7 +4420,13 @@
       "identificador": "0500b49693a459b0eb22",
       "fecha_documento_normalizada": "2023-03-31",
       "primera_deteccion": "2026-12-16T16:09:30+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-30T18:35:46+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-primera/orden-del-dia-1/7010-orden-del-dia-31-de-marzo-de-2023/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "Orden del dia 28 de marzo de 2023 1",
@@ -6706,7 +6718,13 @@
       "identificador": "67ab1862ae7db702c3f4",
       "fecha_documento_normalizada": "2023-04-12",
       "primera_deteccion": "2026-12-12T20:08:18+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-30T18:35:46+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-sexta/2022-2026-1/orden-del-dia-15/primera-legislatura/7027-orden-del-dia-sesion-12-de-abril-de-2023/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "Orden del di a sesion 11 de abril de 2023",
@@ -6717,7 +6735,13 @@
       "identificador": "069fcb1780c519519cde",
       "fecha_documento_normalizada": "2023-04-11",
       "primera_deteccion": "2026-12-12T20:08:18+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-30T18:35:46+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-sexta/2022-2026-1/orden-del-dia-15/primera-legislatura/7020-orden-del-di-a-sesion-11-de-abril-de-2023/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "Orden del di a sesion 29 de marzo de 2023",
@@ -6728,7 +6752,13 @@
       "identificador": "87fc45bb52ce0d69fd88",
       "fecha_documento_normalizada": "2023-03-29",
       "primera_deteccion": "2026-12-12T20:08:18+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-30T18:35:46+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-sexta/2022-2026-1/orden-del-dia-15/primera-legislatura/7008-orden-del-di-a-sesion-29-de-marzo-de-2023/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "Orden del di a sesion 28 de marzo de 2023",
@@ -8934,7 +8964,13 @@
       "identificador": "ef8ec2970072b1bf68cc",
       "fecha_documento_normalizada": "2023-04-12",
       "primera_deteccion": "2026-12-06T00:32:40+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-30T18:35:46+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7129-34-orden-del-di-a-mie-rcoles-12-de-abril-de-2023-proyectos-acta-34-2/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "32 orden del di a mie rcoles 29 marzo de 2023 proyectos acta 32 mujer 1",
@@ -9011,7 +9047,13 @@
       "identificador": "6a3b79e000ca3e11af93",
       "fecha_documento_normalizada": "2023-04-11",
       "primera_deteccion": "2026-12-05T18:28:25+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-30T18:35:46+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7128-33-orden-del-dia-martes-11-de-abril-de-2023-control-politico-cnsc-acta-33-2/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "30 orden del di a martes 21 de marzo de 2023 proyectos acta 30",
