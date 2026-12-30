@@ -1,8 +1,66 @@
 {
   "metodologia": "Índices oficiales; primera detección no equivale a fecha de publicación ni aprobación",
-  "ultima_consulta": "2026-12-29T22:53:09+00:00",
+  "ultima_consulta": "2026-12-30T03:28:31+00:00",
   "nuevos_en_esta_consulta": 4,
   "novedades": [
+    {
+      "titulo": "Orden del dia sesion 10 de noviembre de 2026",
+      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-sexta/2026-2030-1/orden-del-dia-18/primera-legislatura-2026-2027/9708-orden-del-dia-sesion-10-de-noviembre-de-2026/file",
+      "fuente": "Senado · Comisión Sexta",
+      "fuente_id": "senado-c6",
+      "clase": "orden_del_dia",
+      "identificador": "e70ca296bbe6e588567b",
+      "fecha_documento_normalizada": "2026-11-10",
+      "primera_deteccion": "2026-12-30T03:28:31+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-30T03:28:31+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-sexta/2026-2030-1/orden-del-dia-18/primera-legislatura-2026-2027/9708-orden-del-dia-sesion-10-de-noviembre-de-2026/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
+    },
+    {
+      "titulo": "Audiencias públicas territoriales - Proyecto de Ley de Competitividad - Cali ( jpeg, 293 KB )",
+      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-sexta/2026-2030-1/orden-del-dia-18/primera-legislatura-2026-2027/9693-audiencias-publicas-territoriales-proyecto-de-ley-de-competitividad/file",
+      "fuente": "Senado · Comisión Sexta",
+      "fuente_id": "senado-c6",
+      "clase": "orden_del_dia",
+      "identificador": "7088bfe8e534760bc0d6",
+      "fecha_documento_normalizada": null,
+      "primera_deteccion": "2026-12-30T03:28:31+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+    },
+    {
+      "titulo": "Orden del dia plenaria 18 11 2026",
+      "url": "https://www.camara.gov.co/evento/orden-del-dia-plenaria-18-11-2026/",
+      "fuente": "Cámara · Eventos y órdenes del día",
+      "fuente_id": "camara-eventos",
+      "clase": "orden_del_dia",
+      "identificador": "544ea5f9607c12011992",
+      "fecha_documento_normalizada": "2026-11-18",
+      "primera_deteccion": "2026-12-30T03:28:31+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-30T03:28:31+00:00",
+      "documentos_adjuntos": [
+        "https://www.camara.gov.co/wp-content/uploads/2026/11/Plenaria-Orden-del-Dia-Proyectos-2026-11-18-2.pdf",
+        "https://intranet.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso.pdf",
+        "https://www.camara.gov.co/wp-content/uploads/2025/07/Politicas-de-Privacidad-y-Condiciones-de-Uso-1.pdf"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
+    },
+    {
+      "titulo": "Orden del dia noviembre 18 de 2026",
+      "url": "https://www.camara.gov.co/evento/orden-del-dia-noviembre-18-de-2026/",
+      "fuente": "Cámara · Eventos y órdenes del día",
+      "fuente_id": "camara-eventos",
+      "clase": "orden_del_dia",
+      "identificador": "5e5c4444350f5577b43d",
+      "fecha_documento_normalizada": null,
+      "primera_deteccion": "2026-12-30T03:28:31+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+    },
     {
       "titulo": "Orden del dia miercoles 18 de noviembre de 2026 debate control politico prop 006 035 y 048 min agricultura",
       "url": "https://www.camara.gov.co/evento/orden-del-dia-miercoles-18-de-noviembre-de-2026-debate-control-politico-prop-006-035-y-048-min-agricultura/",
@@ -4260,7 +4318,13 @@
       "identificador": "66b6d3322bac72df739c",
       "fecha_documento_normalizada": "2023-04-26",
       "primera_deteccion": "2026-12-16T16:09:30+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-30T03:28:31+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-primera/orden-del-dia-1/7063-orden-del-dia-26-de-abril-de-2023/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "Orden del dia 19 de abril de 2023",
@@ -4271,7 +4335,13 @@
       "identificador": "101142122396e1c7da9d",
       "fecha_documento_normalizada": "2023-04-19",
       "primera_deteccion": "2026-12-16T16:09:30+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-30T03:28:31+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-primera/orden-del-dia-1/7045-orden-del-dia-19-de-abril-de-2023/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "Orden del dia 12 de abril de 2023",
@@ -6517,7 +6587,13 @@
       "identificador": "cefe61905ad48e27bde1",
       "fecha_documento_normalizada": "2023-04-26",
       "primera_deteccion": "2026-12-12T20:08:18+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-30T03:28:31+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-sexta/2022-2026-1/orden-del-dia-15/primera-legislatura/7052-orden-del-dia-sesion-26-de-abril-de-2023/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "Orden del dia sesion 25 de abril de 2023",
@@ -6528,7 +6604,13 @@
       "identificador": "bc10e707c981c68081d2",
       "fecha_documento_normalizada": "2023-04-25",
       "primera_deteccion": "2026-12-12T20:08:18+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-30T03:28:31+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-sexta/2022-2026-1/orden-del-dia-15/primera-legislatura/7051-orden-del-dia-sesion-25-de-abril-de-2023/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "Orden del dia sesion19 de abril de 2023",
@@ -8749,7 +8831,13 @@
       "identificador": "00d44fda42fec9b7fe84",
       "fecha_documento_normalizada": "2023-04-25",
       "primera_deteccion": "2026-12-06T00:32:40+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-30T03:28:31+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7132-37-orden-del-di-a-martes-25-de-abril-de-2023-proyectos-acta-37-1/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "35 orden del dia martes 18 de abril de 2023 control politico mi casa ya acta 35",
@@ -11556,70 +11644,6 @@
       "primera_deteccion": "2026-12-04T09:50:36+00:00",
       "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
       "revisado_para_anexos": "2026-12-04T09:50:36+00:00"
-    },
-    {
-      "titulo": "Gaceta 1978 · Senado de la República · 03/12/2026",
-      "url": "https://svrpubindc.imprenta.gov.co/senado/view/gestion/gacetasPublicas.xhtml",
-      "fuente": "Imprenta Nacional · Gacetas del Congreso",
-      "fuente_id": "gacetas",
-      "clase": "gaceta",
-      "identificador": "eeed57b961421e2a4fc2",
-      "fecha_documento": "03/12/2026",
-      "fecha_documento_normalizada": "2026-12-03",
-      "primera_deteccion": "2026-12-04T09:50:36+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
-      "revisado_para_anexos": "2026-12-04T09:50:36+00:00"
-    },
-    {
-      "titulo": "Orden del dia sesio n conjunta comisiones terceras y cuartas jueves 03 de diciembre de 2026",
-      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-cuarta/orden-del-dia-16/9806-orden-del-dia-sesio-n-conjunta-comisiones-terceras-y-cuartas-jueves-03-de-diciembre-de-2026/file",
-      "fuente": "Senado · Comisión Cuarta",
-      "fuente_id": "senado-c4",
-      "clase": "orden_del_dia",
-      "identificador": "ea835fb2e7481d8ba2fa",
-      "fecha_documento_normalizada": "2026-12-03",
-      "primera_deteccion": "2026-12-03T18:48:24+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
-      "revisado_para_anexos": "2026-12-03T18:48:24+00:00",
-      "documentos_adjuntos": [
-        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-cuarta/orden-del-dia-16/9806-orden-del-dia-sesio-n-conjunta-comisiones-terceras-y-cuartas-jueves-03-de-diciembre-de-2026/file"
-      ],
-      "referencias_proyectos": [],
-      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
-    },
-    {
-      "titulo": "Orden del dia para la sesion ordinaria del dia miercoles 11 de noviembre de 2026",
-      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-cuarta/orden-del-dia-16/9709-orden-del-dia-para-la-sesion-ordinaria-del-dia-miercoles-11-de-noviembre-de-2026/file",
-      "fuente": "Senado · Comisión Cuarta",
-      "fuente_id": "senado-c4",
-      "clase": "orden_del_dia",
-      "identificador": "88b1210bbaec39c37718",
-      "fecha_documento_normalizada": "2026-11-11",
-      "primera_deteccion": "2026-12-03T18:48:24+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
-      "revisado_para_anexos": "2026-12-05T09:45:35+00:00",
-      "documentos_adjuntos": [
-        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-cuarta/orden-del-dia-16/9709-orden-del-dia-para-la-sesion-ordinaria-del-dia-miercoles-11-de-noviembre-de-2026/file"
-      ],
-      "referencias_proyectos": [],
-      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
-    },
-    {
-      "titulo": "Orden del dia sesion 25 de noviembre de 2026",
-      "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-sexta/2026-2030-1/orden-del-dia-18/primera-legislatura-2026-2027/9742-orden-del-dia-sesion-25-de-noviembre-de-2026/file",
-      "fuente": "Senado · Comisión Sexta",
-      "fuente_id": "senado-c6",
-      "clase": "orden_del_dia",
-      "identificador": "a209fcbf1207bf89548d",
-      "fecha_documento_normalizada": "2026-11-25",
-      "primera_deteccion": "2026-12-03T18:48:24+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
-      "revisado_para_anexos": "2026-12-04T09:50:36+00:00",
-      "documentos_adjuntos": [
-        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-sexta/2026-2030-1/orden-del-dia-18/primera-legislatura-2026-2027/9742-orden-del-dia-sesion-25-de-noviembre-de-2026/file"
-      ],
-      "referencias_proyectos": [],
-      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     }
   ]
 }
