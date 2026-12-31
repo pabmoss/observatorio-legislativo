@@ -1,8 +1,21 @@
 {
   "metodologia": "Índices oficiales; primera detección no equivale a fecha de publicación ni aprobación",
-  "ultima_consulta": "2026-12-30T18:35:46+00:00",
-  "nuevos_en_esta_consulta": 0,
+  "ultima_consulta": "2026-12-31T00:02:02+00:00",
+  "nuevos_en_esta_consulta": 1,
   "novedades": [
+    {
+      "titulo": "Gaceta 2049 · Cámara de Representantes · 21/12/2026",
+      "url": "https://svrpubindc.imprenta.gov.co/senado/view/gestion/gacetasPublicas.xhtml",
+      "fuente": "Imprenta Nacional · Gacetas del Congreso",
+      "fuente_id": "gacetas",
+      "clase": "gaceta",
+      "identificador": "6859e2770f048ef95d0d",
+      "fecha_documento": "21/12/2026",
+      "fecha_documento_normalizada": "2026-12-21",
+      "primera_deteccion": "2026-12-31T00:02:02+00:00",
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-31T00:02:02+00:00"
+    },
     {
       "titulo": "Orden del dia sesio n conjunta comisiones terceras y cuartas jueves 03 de diciembre de 2026",
       "url": "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-cuarta/orden-del-dia-16/9806-orden-del-dia-sesio-n-conjunta-comisiones-terceras-y-cuartas-jueves-03-de-diciembre-de-2026/file",
@@ -4437,7 +4450,13 @@
       "identificador": "49a8798276cbec6f834d",
       "fecha_documento_normalizada": "2023-03-28",
       "primera_deteccion": "2026-12-16T16:09:30+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-31T00:02:02+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-primera/orden-del-dia-1/7004-orden-del-dia-28-de-marzo-de-2023-1/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "Orden del dia 28 de febrero de 2023",
@@ -4448,7 +4467,13 @@
       "identificador": "90405fde1c7327230ca5",
       "fecha_documento_normalizada": "2023-02-28",
       "primera_deteccion": "2026-12-16T16:09:30+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-31T00:02:02+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-segunda/6940-orden-del-dia-28-de-febrero-de-2023/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "Orden del dia 15 de febrero de 2023",
@@ -4459,7 +4484,13 @@
       "identificador": "1d0a6c55bbde2cd5be3d",
       "fecha_documento_normalizada": "2023-02-15",
       "primera_deteccion": "2026-12-16T16:09:30+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-31T00:02:02+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-segunda/6926-orden-del-dia-15-de-febrero-de-2023/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "Agenda legislativa del 15 al 18 de noviembre de 2022 1",
@@ -4772,7 +4803,13 @@
       "identificador": "1f8e4fce27c9eb143aaf",
       "fecha_documento_normalizada": "2022-11-22",
       "primera_deteccion": "2026-12-16T05:16:25+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-31T00:02:02+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-tercera/orden-del-dia-3/6671-orden-del-dia-22-de-noviembre-de-2022/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "Agenda legislativa del 15 al 18 de noviembre de 2022 2",
@@ -6769,7 +6806,13 @@
       "identificador": "42518de768145a2a2405",
       "fecha_documento_normalizada": "2023-03-28",
       "primera_deteccion": "2026-12-12T20:08:18+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-31T00:02:02+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-sexta/2022-2026-1/orden-del-dia-15/primera-legislatura/6997-orden-del-di-a-sesion-28-de-marzo-de-2023/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "Orden del dia sesion 19 de junio de 2024",
@@ -9064,7 +9107,13 @@
       "identificador": "2d78e282de58bdffbd5c",
       "fecha_documento_normalizada": "2023-03-21",
       "primera_deteccion": "2026-12-05T18:28:25+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
+      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados",
+      "revisado_para_anexos": "2026-12-31T00:02:02+00:00",
+      "documentos_adjuntos": [
+        "https://www.senado.gov.co/index.php/documentos/comisiones/constitucionales/comision-septima/orden-del-dia-2/2023-18/7126-30-orden-del-di-a-martes-21-de-marzo-de-2023-proyectos-acta-30/file"
+      ],
+      "referencias_proyectos": [],
+      "leyenda_extraccion": "Referencias textuales automáticas; no acreditan trámite, aprobación ni lectura completa"
     },
     {
       "titulo": "23 citacion sesion ordinaria discusion y votacion pl martes 03dic24 acta 23",
@@ -11711,17 +11760,6 @@
       "clase": "orden_del_dia",
       "identificador": "3398e69f653f74b0531f",
       "fecha_documento_normalizada": null,
-      "primera_deteccion": "2026-12-04T09:50:36+00:00",
-      "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
-    },
-    {
-      "titulo": "Orden del dia 2025 10 21 martes 21 de octubre de 2025 vot pls",
-      "url": "https://www.camara.gov.co/evento/orden-del-dia-2025-10-21-martes-21-de-octubre-de-2025-vot-pls/",
-      "fuente": "Cámara · Eventos y órdenes del día",
-      "fuente_id": "camara-eventos",
-      "clase": "orden_del_dia",
-      "identificador": "267dcfe05860262ee932",
-      "fecha_documento_normalizada": "2025-10-21",
       "primera_deteccion": "2026-12-04T09:50:36+00:00",
       "estado_verificacion": "Enlace detectado; contenido y efectos jurídicos no verificados"
     }
